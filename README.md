@@ -112,6 +112,16 @@ sqlite3 lgd.sqlite "SELECT state_slug, COUNT(*) FROM villages GROUP BY state_slu
 
 ---
 
+## Related datasets
+
+Part of a family of open India datasets. Everything here joins cleanly to the others via LGD codes.
+
+- **[india-pincodes](https://github.com/ashutoshsinghai/india-pincodes)** — India Post pincode directory (165,627 offices) enriched with LGD admin codes down to village & ward.
+- **[india-boundaries](https://github.com/ashutoshsinghai/india-boundaries)** — India's administrative boundaries, state by state: shapefile, GeoJSON and Parquet, cut from bharatlas.
+- **[india-schools](https://github.com/ashutoshsinghai/india-schools)** — every school in India, consolidated from UDISE+ (1.74M records).
+
+---
+
 ## License
 
 - **Code** (`scripts/`): [MIT](LICENSE)
