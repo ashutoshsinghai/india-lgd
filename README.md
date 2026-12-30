@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🇮🇳 lgd-india
+# 🇮🇳 india-lgd
 
 ### India's Local Government Directory — ready to query.
 
@@ -85,7 +85,7 @@ Every row carries the official LGD code as its stable identifier. Indexes on eve
 
 ```bash
 curl -L -o lgd.sqlite \
-  "https://github.com/ashutoshsinghai/lgd-india/releases/latest/download/lgd-v2026.12.24.sqlite"
+  "https://github.com/ashutoshsinghai/india-lgd/releases/latest/download/lgd-v2026.12.24.sqlite"
 
 sqlite3 lgd.sqlite "SELECT state_slug, COUNT(*) FROM villages GROUP BY state_slug ORDER BY 2 DESC LIMIT 5"
 ```

@@ -6,7 +6,7 @@ Query India's Local Government Directory in any language with SQLite bindings. A
 
 ```bash
 curl -L -o lgd.sqlite \
-  "https://github.com/ashutoshsinghai/lgd-india/releases/latest/download/lgd-v2026.12.24.sqlite"
+  "https://github.com/ashutoshsinghai/india-lgd/releases/latest/download/lgd-v2026.12.24.sqlite"
 ```
 
 Only need one state? See [DOWNLOADS.md](DOWNLOADS.md) — per-state ZIPs range from 20 KB (Lakshadweep) to 24 MB (Uttar Pradesh).
@@ -127,8 +127,8 @@ console.log(villages.length, 'villages in Bagalkote');
 If you want to rebuild the SQLite from the raw release assets yourself:
 
 ```bash
-git clone https://github.com/ashutoshsinghai/lgd-india.git
-cd lgd-india
+git clone https://github.com/ashutoshsinghai/india-lgd.git
+cd india-lgd
 python3 -m venv .venv && .venv/bin/pip install lxml
 .venv/bin/python scripts/fetch_release.py --sqlite   # downloads + verifies checksums
 sqlite3 data/lgd.sqlite

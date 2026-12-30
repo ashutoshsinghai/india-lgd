@@ -11,8 +11,8 @@ Issues welcome. Easy wins:
 ## Local setup
 
 ```bash
-git clone https://github.com/ashutoshsinghai/lgd-india.git
-cd lgd-india
+git clone https://github.com/ashutoshsinghai/india-lgd.git
+cd india-lgd
 python3 -m venv .venv && .venv/bin/pip install lxml
 .venv/bin/python scripts/fetch_release.py --sqlite    # pulls latest release + verifies
 sqlite3 data/lgd.sqlite
